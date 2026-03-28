@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Betting Demo</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+  <h1>Welcome to Betting Demo Site</h1>
+
+  <h2>Select Team</h2>
+
+  <button onclick="bet('Team A')">Bet on Team A</button>
+  <button onclick="bet('Team B')">Bet on Team B</button>
+
+  <h3 id="result"></h3>
+
+  <script>
+    function bet(team) {
+      let win = Math.random() > 0.5;
+      if(win){
+        document.getElementById("result").innerText = 
+          "You WON betting on " + team;
+      } else {
+        document.getElementById("result").innerText = 
+          "You LOST betting on " + team;
+      }
+    }
+  </script>
+
+</body>
+</html>
