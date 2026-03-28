@@ -1,0 +1,2 @@
+# Funbet
+Simple betting website
